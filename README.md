@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Saeed 👋
 
-<!--
-**Saeedliaqa/Saeedliaqa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CS Graduate  
+🤖 Passionate about Machine Learning & Artificial Intelligence  
+💻 Building AI/ML projects with Python  
+🚀 Open to opportunities in AI, ML & Software Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- Python
+- Machine Learning
+- Data Analysis (NumPy, Pandas)
+- Data Visualization (Matplotlib, Seaborn)
+
+---
+
+## 📌 Current Projects
+- 🔄 ML projects — uploading soon
+- 🔜 End-to-end AI application
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/muhammad-saeed-liaqat-/
